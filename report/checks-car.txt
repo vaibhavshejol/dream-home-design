@@ -1,0 +1,3 @@
+PASS Hatchback 3.85 x 1.74 m: reverse in, tightest gap 483 mm on a 9 m road
+PASS Compact SUV 4.00 x 1.79 m: reverse in, tightest gap 458 mm on a 9 m road
+2 of 2 passed

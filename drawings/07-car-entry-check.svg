@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420" font-family="Arial, Helvetica, sans-serif"><title>CAR ENTRY CHECK</title><rect width="100%" height="100%" fill="#fff"/>
+<path d="M6.00 414.00L291.00 414.00L291.00 6.00L6.00 6.00Z" fill="none" stroke="#222" stroke-width="0.5"/>
+<path d="M6.00 386.00L291.00 386.00" fill="none" stroke="#222" stroke-width="0.35"/>
+<path d="M201.00 414.00L201.00 386.00" fill="none" stroke="#222" stroke-width="0.35"/>
+<text x="12.00" y="394.00" font-size="5.56" text-anchor="start" fill="#111" font-weight="bold">G+3 MIXED-USE BUILDING</text>
+<text x="12.00" y="400.00" font-size="3.61" text-anchor="start" fill="#111">Wagholi, Pune, Maharashtra  |  Plot 25'-0" x 40'-0" (1000 sq ft)</text>
+<text x="12.00" y="405.00" font-size="3.61" text-anchor="start" fill="#111">Road side: East (assumed, not confirmed)  |  Road width assumed 9 m</text>
+<text x="12.00" y="410.50" font-size="4.73" text-anchor="start" fill="#c01818" font-weight="bold">CONCEPT ONLY - NOT FOR CONSTRUCTION</text>
+<text x="205.00" y="394.00" font-size="4.73" text-anchor="start" fill="#111" font-weight="bold">CAR ENTRY CHECK</text>
+<text x="205.00" y="400.00" font-size="3.34" text-anchor="start" fill="#111">Scale 1:100 at A3  |  Lengths in feet-inches</text>
+<text x="205.00" y="405.50" font-size="3.89" text-anchor="start" fill="#111">Sheet 7</text>
+<text x="205.00" y="410.50" font-size="2.92" text-anchor="start" fill="#555">All sheets come from source/building.json</text>
+<path d="M26.66 323.05L282.69 323.05L282.69 233.05L26.66 233.05Z" fill="#eeeeee" stroke="#999" stroke-width="0.18"/>
+<text x="240.02" y="302.43" font-size="4.17" text-anchor="middle" fill="#111">Road 9 m (assumed)</text>
+<path d="M108.95 233.05L185.15 233.05L185.15 111.13L108.95 111.13Z" fill="none" stroke="#3a7d3a" stroke-width="0.18" stroke-dasharray="3 1.7999999999999998"/>
+<path d="M112.00 230.00L113.52 230.00L113.52 188.85L112.00 188.85Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M112.00 182.76L113.52 182.76L113.52 156.09L112.00 156.09Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M113.52 230.00L114.74 230.00L114.74 228.48L113.52 228.48Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M138.82 230.00L140.57 230.00L140.57 228.48L138.82 228.48Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M139.43 228.48L140.57 228.48L140.57 179.71L139.43 179.71Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M113.52 193.42L128.76 193.42L128.76 192.28L113.52 192.28Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M137.15 193.42L139.43 193.42L139.43 192.28L137.15 192.28Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M113.52 179.71L140.57 179.71L140.57 178.56L113.52 178.56Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M113.52 157.23L141.46 157.23L141.46 156.09L113.52 156.09Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M112.00 230.00L114.29 230.00L114.29 226.19L112.00 226.19Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M150.48 230.00L152.77 230.00L152.77 226.19L150.48 226.19Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 230.00L182.10 230.00L182.10 226.19L179.82 226.19Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M112.00 194.95L114.29 194.95L114.29 191.14L112.00 191.14Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 194.95L182.10 194.95L182.10 191.14L179.82 191.14Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M112.00 181.23L114.29 181.23L114.29 177.42L112.00 177.42Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M150.48 181.99L152.77 181.99L152.77 178.18L150.48 178.18Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 181.23L182.10 181.23L182.10 177.42L179.82 177.42Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M112.00 158.37L114.29 158.37L114.29 154.56L112.00 154.56Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M150.48 157.61L152.77 157.61L152.77 153.80L150.48 153.80Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 158.37L182.10 158.37L182.10 154.56L179.82 154.56Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M112.00 128.65L114.29 128.65L114.29 124.84L112.00 124.84Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M150.48 128.65L152.77 128.65L152.77 124.84L150.48 124.84Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 128.65L182.10 128.65L182.10 124.84L179.82 124.84Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M112.00 117.99L114.29 117.99L114.29 114.18L112.00 114.18Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M161.53 117.99L163.82 117.99L163.82 114.18L161.53 114.18Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M179.82 117.99L182.10 117.99L182.10 114.18L179.82 114.18Z" fill="#111" stroke="#222" stroke-width="0.25"/>
+<path d="M157.34 180.62L157.34 220.62L175.24 220.62L175.24 180.62Z" fill="none" stroke="#b03028" stroke-width="0.35"/>
+<path d="M157.34 202.05L157.34 242.05L175.24 242.05L175.24 202.05Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M157.34 223.48L157.34 263.48L175.24 263.48L175.24 223.48Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M157.05 233.14L159.15 273.09L177.02 272.15L174.93 232.20Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M156.98 240.74L165.29 279.87L182.80 276.14L174.49 237.02Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M158.09 248.26L172.43 285.60L189.14 279.19L174.80 241.84Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M160.37 255.51L180.37 290.15L195.87 281.20L175.87 246.56Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M163.75 262.31L188.92 293.40L202.83 282.13L177.66 251.05Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M168.15 268.51L197.88 295.27L209.86 281.97L180.13 255.20Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M173.47 273.93L207.02 295.72L216.77 280.71L183.22 258.92Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M179.58 278.46L216.12 294.73L223.40 278.38L186.86 262.11Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M186.31 281.98L224.95 292.33L229.58 275.04L190.95 264.69Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M193.52 284.40L233.30 288.58L235.17 270.78L195.39 266.60Z" fill="none" stroke="#d89a94" stroke-width="0.15"/>
+<path d="M198.49 285.37L238.49 285.37L238.49 267.47L198.49 267.47Z" fill="none" stroke="#b03028" stroke-width="0.35"/>
+<text x="14.00" y="16.00" font-size="4.17" text-anchor="start" fill="#111" font-weight="bold">Compact SUV 4.00 x 1.79 m: reverse in, in one movement.</text>
+<text x="14.00" y="22.00" font-size="3.61" text-anchor="start" fill="#111">Smallest gap to any column, wall, neighbour or far road edge: 458 mm.</text>
+<text x="14.00" y="27.50" font-size="3.34" text-anchor="start" fill="#111">Rear-axle turning radius 3.9 m. Assumes a clear road edge: no parked cars, pole, drain or level drop in front.</text>
+<circle cx="268.00" cy="360.00" r="8.00" fill="none" stroke="#222" stroke-width="0.18"/>
+<path d="M276.00 360.00L264.47 357.37L266.40 360.00L264.47 362.63Z" fill="#222" stroke="#222" stroke-width="0.18"/>
+<text x="279.50" y="361.20" font-size="5.00" text-anchor="middle" fill="#111" font-weight="bold">N</text></svg>

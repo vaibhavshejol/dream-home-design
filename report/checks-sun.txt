@@ -1,0 +1,7 @@
+PASS pv shaded 3.8% on 21 Dec, 9:00-15:00
+PASS swh shaded 6.7% on 21 Dec, 9:00-15:00
+PASS pv shaded 3.9% on 21 Mar, 9:00-15:00
+PASS swh shaded 2.8% on 21 Mar, 9:00-15:00
+PASS pv shaded 3.4% on 21 Jun, 9:00-15:00
+PASS swh shaded 9.3% on 21 Jun, 9:00-15:00
+6 of 6 passed

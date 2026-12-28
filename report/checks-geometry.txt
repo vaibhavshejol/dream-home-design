@@ -1,0 +1,63 @@
+PASS plot minus open space = 23 x 38 = 874 sq ft
+PASS GF: rooms do not overlap 
+PASS GF: rooms do not overlap walls 
+PASS GF: everything incl. balconies inside footprint, so inside plot
+PASS GF: columns stay at walls and corners, clear of car bay and two-wheelers 
+PASS GF: furniture clear of walls 
+PASS GF: doorways clear 
+PASS F1: rooms do not overlap 
+PASS F1: rooms do not overlap walls 
+PASS F1: everything incl. balconies inside footprint, so inside plot
+PASS F1: rooms + walls + shaft + stair = 874.00 sq ft
+PASS F1: columns stay at walls and corners, clear of car bay and two-wheelers 
+PASS F1 2BHK Living: window 13.5 >= 12.6 sq ft
+PASS F1 2BHK Kitchen: window 12.2 >= 10.8 sq ft
+PASS F1 2BHK Bedroom 1: window 20.0 >= 10.5 sq ft
+PASS F1 2BHK Common toilet: window 4.0 >= 3.2 sq ft
+PASS F1 2BHK Master bedroom: window 22.5 >= 11.7 sq ft
+PASS F1 2BHK Common bathroom: window 4.0 >= 3.2 sq ft
+PASS F1 2BHK Study / utility: window 11.0 >= 4.6 sq ft
+PASS F1: furniture clear of walls 
+PASS F1: doorways clear 
+PASS F2: rooms do not overlap 
+PASS F2: rooms do not overlap walls 
+PASS F2: everything incl. balconies inside footprint, so inside plot
+PASS F2: rooms + walls + shaft + stair = 874.00 sq ft
+PASS F2: columns stay at walls and corners, clear of car bay and two-wheelers 
+PASS F2 1BHK Living: window 13.5 >= 12.6 sq ft
+PASS F2 1BHK Kitchen: window 12.2 >= 10.8 sq ft
+PASS F2 1BHK Bedroom: window 20.0 >= 10.5 sq ft
+PASS F2 1BHK Attached toilet + bath: window 4.0 >= 3.2 sq ft
+PASS F2 1RK 1RK room: window 22.5 >= 15.1 sq ft
+PASS F2 1RK Attached toilet + bath: window 4.0 >= 3.2 sq ft
+PASS F2 1RK Kitchen: window 11.0 >= 10.8 sq ft
+PASS F2: furniture clear of walls 
+PASS F2: doorways clear 
+PASS F3: rooms do not overlap 
+PASS F3: rooms do not overlap walls 
+PASS F3: everything incl. balconies inside footprint, so inside plot
+PASS F3: rooms + walls + shaft + stair = 874.00 sq ft
+PASS F3: columns stay at walls and corners, clear of car bay and two-wheelers 
+PASS F3 1BHK Living: window 13.5 >= 12.6 sq ft
+PASS F3 1BHK Kitchen: window 12.2 >= 10.8 sq ft
+PASS F3 1BHK Bedroom: window 20.0 >= 10.5 sq ft
+PASS F3 1BHK Attached toilet + bath: window 4.0 >= 3.2 sq ft
+PASS F3 1RK 1RK room: window 22.5 >= 15.1 sq ft
+PASS F3 1RK Attached toilet + bath: window 4.0 >= 3.2 sq ft
+PASS F3 1RK Kitchen: window 11.0 >= 10.8 sq ft
+PASS F3: furniture clear of walls 
+PASS F3: doorways clear 
+PASS shaft 2.60 sq m >= 2.4, side >= 1.2 m, height 11.99 m <= 12
+PASS GF stair: riser 185 mm, tread 254 mm
+PASS GF clear height 3.010 m
+PASS GF flight fits
+PASS F1 stair: riser 181 mm, tread 254 mm
+PASS F1 clear height 2.756 m
+PASS F1 flight fits
+PASS F2 stair: riser 181 mm, tread 254 mm
+PASS F2 clear height 2.756 m
+PASS F2 flight fits
+PASS F3 stair: riser 181 mm, tread 254 mm
+PASS F3 clear height 2.756 m
+PASS F3 flight fits
+62 of 62 passed

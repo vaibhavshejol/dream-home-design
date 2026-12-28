@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 297 420" font-family="Arial, Helvetica, sans-serif"><title>TERRACE PLAN</title><rect width="100%" height="100%" fill="#fff"/>
+<path d="M6.00 414.00L291.00 414.00L291.00 6.00L6.00 6.00Z" fill="none" stroke="#222" stroke-width="0.5"/>
+<path d="M6.00 386.00L291.00 386.00" fill="none" stroke="#222" stroke-width="0.35"/>
+<path d="M201.00 414.00L201.00 386.00" fill="none" stroke="#222" stroke-width="0.35"/>
+<text x="12.00" y="394.00" font-size="5.56" text-anchor="start" fill="#111" font-weight="bold">G+3 MIXED-USE BUILDING</text>
+<text x="12.00" y="400.00" font-size="3.61" text-anchor="start" fill="#111">Wagholi, Pune, Maharashtra  |  Plot 25'-0" x 40'-0" (1000 sq ft)</text>
+<text x="12.00" y="405.00" font-size="3.61" text-anchor="start" fill="#111">Road side: East (assumed, not confirmed)  |  Road width assumed 9 m</text>
+<text x="12.00" y="410.50" font-size="4.73" text-anchor="start" fill="#c01818" font-weight="bold">CONCEPT ONLY - NOT FOR CONSTRUCTION</text>
+<text x="205.00" y="394.00" font-size="4.73" text-anchor="start" fill="#111" font-weight="bold">TERRACE PLAN</text>
+<text x="205.00" y="400.00" font-size="3.34" text-anchor="start" fill="#111">Scale 1:50 at A3  |  Lengths in feet-inches</text>
+<text x="205.00" y="405.50" font-size="3.89" text-anchor="start" fill="#111">Sheet 4</text>
+<text x="205.00" y="410.50" font-size="2.92" text-anchor="start" fill="#555">All sheets come from source/building.json</text>
+<path d="M41.90 344.10L194.30 344.10L194.30 100.26L41.90 100.26Z" fill="none" stroke="#3a7d3a" stroke-width="0.3" stroke-dasharray="3 1.7999999999999998"/>
+<text x="118.10" y="367.60" font-size="4.45" text-anchor="middle" fill="#3a7d3a" font-weight="bold">ROAD  (East side, assumed)</text>
+<path d="M48.00 338.00L188.21 338.00L188.21 106.35L48.00 106.35Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M50.29 335.71L185.92 335.71L185.92 108.64L50.29 108.64Z" fill="#fbfaf6" stroke="#222" stroke-width="0.35"/>
+<path d="M158.49 237.42L188.21 237.42L188.21 190.17L158.49 190.17Z" fill="#5b5f63" stroke="#222" stroke-width="0.35"/>
+<path d="M160.78 235.13L185.16 235.13L185.16 192.46L160.78 192.46Z" fill="#eceff1" stroke="#222" stroke-width="0.18"/>
+<path d="M160.78 235.13L185.16 192.46" fill="none" stroke="#222" stroke-width="0.18" stroke-dasharray="1.5 0.8999999999999999"/>
+<path d="M160.78 192.46L185.16 235.13" fill="none" stroke="#222" stroke-width="0.18" stroke-dasharray="1.5 0.8999999999999999"/>
+<path d="M51.05 235.13L127.25 235.13L127.25 192.46L51.05 192.46Z" fill="#f4f1f7" stroke="#f4f1f7" stroke-width="0.18"/>
+<path d="M101.85 235.13L106.93 235.13L106.93 214.81L101.85 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M96.77 235.13L101.85 235.13L101.85 214.81L96.77 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M91.69 235.13L96.77 235.13L96.77 214.81L91.69 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M86.61 235.13L91.69 235.13L91.69 214.81L86.61 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M81.53 235.13L86.61 235.13L86.61 214.81L81.53 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M76.45 235.13L81.53 235.13L81.53 214.81L76.45 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M71.37 235.13L76.45 235.13L76.45 214.81L71.37 214.81Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M51.05 235.13L71.37 235.13L71.37 192.46L51.05 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M71.37 212.78L76.45 212.78L76.45 192.46L71.37 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M76.45 212.78L81.53 212.78L81.53 192.46L76.45 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M81.53 212.78L86.61 212.78L86.61 192.46L81.53 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M86.61 212.78L91.69 212.78L91.69 192.46L86.61 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M91.69 212.78L96.77 212.78L96.77 192.46L91.69 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M96.77 212.78L101.85 212.78L101.85 192.46L96.77 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M101.85 212.78L106.93 212.78L106.93 192.46L101.85 192.46Z" fill="none" stroke="#888" stroke-width="0.15"/>
+<path d="M48.00 237.42L51.05 237.42L51.05 225.83L48.00 225.83Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M48.00 201.45L51.05 201.45L51.05 190.17L48.00 190.17Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M51.05 237.42L129.53 237.42L129.53 235.13L51.05 235.13Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M51.05 192.46L129.53 192.46L129.53 190.17L51.05 190.17Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M127.25 235.13L129.53 235.13L129.53 222.79L127.25 222.79Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M127.25 206.02L129.53 206.02L129.53 192.46L127.25 192.46Z" fill="#5b5f63" stroke="#222" stroke-width="0.12"/>
+<path d="M129.53 206.02L146.30 206.02" fill="none" stroke="#222" stroke-width="0.3"/>
+<path d="M129.53 222.79L131.41 222.68L133.26 222.37L135.07 221.84L136.81 221.13L138.45 220.22L139.99 219.13L141.39 217.88L142.64 216.47L143.73 214.94L144.64 213.30L145.36 211.56L145.88 209.75L146.19 207.90L146.30 206.02" fill="none" stroke="#666" stroke-width="0.18"/>
+<text x="125.05" y="215.00" font-size="2.36" text-anchor="middle" fill="#7a4a00">D2</text>
+<path d="M48.00 225.83L48.00 201.45L51.05 201.45L51.05 225.83Z" fill="#fff" stroke="#1764a8" stroke-width="0.18"/>
+<path d="M49.52 225.83L49.52 201.45" fill="none" stroke="#1764a8" stroke-width="0.18"/>
+<text x="53.25" y="214.24" font-size="2.36" text-anchor="middle" fill="#1764a8">W4</text>
+<circle cx="67.51" cy="213.64" r="12.71" fill="#dbeaf5" stroke="#1764a8" stroke-width="0.18"/>
+<text x="67.51" y="213.24" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">1500 L</text>
+<text x="67.51" y="216.64" font-size="2.50" text-anchor="middle" fill="#111">tank over</text>
+<circle cx="102.86" cy="213.64" r="12.71" fill="#dbeaf5" stroke="#1764a8" stroke-width="0.18"/>
+<text x="102.86" y="213.24" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">1500 L</text>
+<text x="102.86" y="216.64" font-size="2.50" text-anchor="middle" fill="#111">tank over</text>
+<text x="117.19" y="230.71" font-size="3.06" text-anchor="middle" fill="#111">DN</text>
+<path d="M54.10 334.34L75.66 334.34L75.66 288.74L54.10 288.74Z" fill="#dde6f3" stroke="#2b4a78" stroke-width="0.25"/>
+<text x="64.88" y="310.54" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">PV-1</text>
+<text x="64.88" y="314.54" font-size="2.78" text-anchor="middle" fill="#111">580 W</text>
+<path d="M87.01 334.34L108.58 334.34L108.58 288.74L87.01 288.74Z" fill="#dde6f3" stroke="#2b4a78" stroke-width="0.25"/>
+<text x="97.80" y="310.54" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">PV-2</text>
+<text x="97.80" y="314.54" font-size="2.78" text-anchor="middle" fill="#111">580 W</text>
+<path d="M119.93 334.34L141.50 334.34L141.50 288.74L119.93 288.74Z" fill="#dde6f3" stroke="#2b4a78" stroke-width="0.25"/>
+<text x="130.72" y="310.54" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">PV-3</text>
+<text x="130.72" y="314.54" font-size="2.78" text-anchor="middle" fill="#111">580 W</text>
+<path d="M152.85 334.34L174.42 334.34L174.42 288.74L152.85 288.74Z" fill="#dde6f3" stroke="#2b4a78" stroke-width="0.25"/>
+<text x="163.63" y="310.54" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">PV-4</text>
+<text x="163.63" y="314.54" font-size="2.78" text-anchor="middle" fill="#111">580 W</text>
+<path d="M54.10 288.01L75.66 288.01L75.66 242.41L54.10 242.41Z" fill="#dde6f3" stroke="#2b4a78" stroke-width="0.25"/>
+<text x="64.88" y="264.21" font-size="3.20" text-anchor="middle" fill="#111" font-weight="bold">PV-5</text>
+<text x="64.88" y="268.21" font-size="2.78" text-anchor="middle" fill="#111">580 W</text>
+<path d="M54.10 147.80L90.01 147.80L90.01 110.01L54.10 110.01Z" fill="#f5e4d3" stroke="#7a4a20" stroke-width="0.25"/>
+<path d="M88.18 147.80L99.15 147.80L99.15 110.01L88.18 110.01Z" fill="#fff" stroke="#7a4a20" stroke-width="0.18"/>
+<text x="72.05" y="127.41" font-size="2.92" text-anchor="middle" fill="#111" font-weight="bold">SOLAR</text>
+<text x="72.05" y="130.41" font-size="2.92" text-anchor="middle" fill="#111" font-weight="bold">HEATER</text>
+<text x="72.05" y="133.71" font-size="2.78" text-anchor="middle" fill="#111">250 L/day</text>
+<path d="M135.17 147.80L171.08 147.80L171.08 110.01L135.17 110.01Z" fill="#f5e4d3" stroke="#7a4a20" stroke-width="0.25"/>
+<path d="M169.26 147.80L180.23 147.80L180.23 110.01L169.26 110.01Z" fill="#fff" stroke="#7a4a20" stroke-width="0.18"/>
+<text x="153.13" y="127.41" font-size="2.92" text-anchor="middle" fill="#111" font-weight="bold">SOLAR</text>
+<text x="153.13" y="130.41" font-size="2.92" text-anchor="middle" fill="#111" font-weight="bold">HEATER</text>
+<text x="153.13" y="133.71" font-size="2.78" text-anchor="middle" fill="#111">250 L/day</text>
+<text x="143.71" y="198.79" font-size="2.64" text-anchor="middle" fill="#111" font-weight="bold">STAIR</text>
+<text x="143.71" y="201.59" font-size="2.64" text-anchor="middle" fill="#111" font-weight="bold">ACCESS</text>
+<text x="136.39" y="262.41" font-size="3.61" text-anchor="middle" fill="#111" font-weight="bold">OPEN TERRACE</text>
+<text x="136.39" y="266.41" font-size="2.78" text-anchor="middle" fill="#111">rain outlets to harvesting</text>
+<text x="118.10" y="169.75" font-size="3.61" text-anchor="middle" fill="#111" font-weight="bold">OPEN TERRACE</text>
+<path d="M48.00 349.10L129.53 349.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M47.20 349.90L48.80 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M48.00 350.60L48.00 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M128.73 349.90L130.33 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M129.53 350.60L129.53 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="88.77" y="348.20" font-size="2.78" text-anchor="middle" fill="#b02020">13'-4½"</text>
+<path d="M129.53 349.10L158.49 349.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M128.73 349.90L130.33 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M129.53 350.60L129.53 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M157.69 349.90L159.29 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M158.49 350.60L158.49 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="144.01" y="348.20" font-size="2.78" text-anchor="middle" fill="#b02020">4'-9"</text>
+<path d="M158.49 349.10L188.21 349.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M157.69 349.90L159.29 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M158.49 350.60L158.49 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M187.41 349.90L189.01 348.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M188.21 350.60L188.21 347.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="173.35" y="348.20" font-size="2.78" text-anchor="middle" fill="#b02020">4'-10½"</text>
+<path d="M48.00 355.10L188.21 355.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M47.20 355.90L48.80 354.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M48.00 356.60L48.00 353.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M187.41 355.90L189.01 354.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M188.21 356.60L188.21 353.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="118.10" y="354.20" font-size="2.92" text-anchor="middle" fill="#b02020">23'-0"</text>
+<path d="M41.90 361.10L194.30 361.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M41.10 361.90L42.70 360.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M41.90 362.60L41.90 359.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M193.50 361.90L195.10 360.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M194.30 362.60L194.30 359.60" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="118.10" y="360.20" font-size="2.92" text-anchor="middle" fill="#b02020">PLOT 25'-0"</text>
+<path d="M36.90 338.00L36.90 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 338.80L37.70 337.20" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 338.00L38.40 338.00" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 238.22L37.70 236.62" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 237.42L38.40 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="36.00" y="287.71" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 36.00 287.71)">16'-6"</text>
+<path d="M36.90 237.42L36.90 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 238.22L37.70 236.62" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 237.42L38.40 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 190.97L37.70 189.37" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 190.17L38.40 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="36.00" y="213.79" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 36.00 213.79)">7'-9"</text>
+<path d="M36.90 190.17L36.90 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 190.97L37.70 189.37" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 190.17L38.40 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M36.10 107.15L37.70 105.55" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M35.40 106.35L38.40 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="36.00" y="148.26" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 36.00 148.26)">13'-9"</text>
+<path d="M29.90 338.00L29.90 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M29.10 338.80L30.70 337.20" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M28.40 338.00L31.40 338.00" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M29.10 107.15L30.70 105.55" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M28.40 106.35L31.40 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="29.00" y="222.18" font-size="2.92" text-anchor="middle" fill="#b02020" transform="rotate(-90 29.00 222.18)">38'-0"</text>
+<path d="M22.90 344.10L22.90 100.26" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M22.10 344.90L23.70 343.30" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M21.40 344.10L24.40 344.10" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M22.10 101.06L23.70 99.46" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M21.40 100.26L24.40 100.26" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="22.00" y="222.18" font-size="2.92" text-anchor="middle" fill="#b02020" transform="rotate(-90 22.00 222.18)">PLOT 40'-0"</text>
+<path d="M200.30 338.00L200.30 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 338.80L201.10 337.20" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 338.00L201.80 338.00" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 238.22L201.10 236.62" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 237.42L201.80 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="199.40" y="287.71" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 199.40 287.71)">16'-6"</text>
+<path d="M200.30 237.42L200.30 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 238.22L201.10 236.62" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 237.42L201.80 237.42" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 190.97L201.10 189.37" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 190.17L201.80 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="199.40" y="213.79" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 199.40 213.79)">7'-9"</text>
+<path d="M200.30 190.17L200.30 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 190.97L201.10 189.37" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 190.17L201.80 190.17" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M199.50 107.15L201.10 105.55" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<path d="M198.80 106.35L201.80 106.35" fill="none" stroke="#b02020" stroke-width="0.15"/>
+<text x="199.40" y="148.26" font-size="2.78" text-anchor="middle" fill="#b02020" transform="rotate(-90 199.40 148.26)">13'-9"</text>
+<text x="44.95" y="98.76" font-size="2.50" text-anchor="middle" fill="#b02020">1'-0"</text>
+<text x="191.26" y="98.76" font-size="2.50" text-anchor="middle" fill="#b02020">1'-0"</text>
+<path d="M38.90 225.22L43.90 225.22" fill="none" stroke="#222" stroke-width="0.5"/>
+<path d="M37.90 225.22L39.90 225.22L38.90 222.62Z" fill="#222" stroke="#222" stroke-width="0.25"/>
+<text x="38.90" y="228.82" font-size="3.89" text-anchor="middle" fill="#111" font-weight="bold">A</text>
+<path d="M197.30 225.22L192.30 225.22" fill="none" stroke="#222" stroke-width="0.5"/>
+<path d="M196.30 225.22L198.30 225.22L197.30 222.62Z" fill="#222" stroke="#222" stroke-width="0.25"/>
+<text x="197.30" y="228.82" font-size="3.89" text-anchor="middle" fill="#111" font-weight="bold">A</text>
+<circle cx="268.00" cy="350.00" r="8.00" fill="none" stroke="#222" stroke-width="0.18"/>
+<path d="M276.00 350.00L264.47 347.37L266.40 350.00L264.47 352.63Z" fill="#222" stroke="#222" stroke-width="0.18"/>
+<text x="279.50" y="351.20" font-size="5.00" text-anchor="middle" fill="#111" font-weight="bold">N</text>
+<text x="222.00" y="32.00" font-size="4.17" text-anchor="start" fill="#111" font-weight="bold">TERRACE NOTES</text>
+<text x="222.00" y="38.00" font-size="2.78" text-anchor="start" fill="#111">Terrace level +39'-4"</text>
+<text x="222.00" y="41.90" font-size="2.78" text-anchor="start" fill="#111">PV: 5 x 580 W = 2.9 kWp</text>
+<text x="222.00" y="45.80" font-size="2.78" text-anchor="start" fill="#111">tilt 18 deg, facing south</text>
+<text x="222.00" y="49.70" font-size="2.78" text-anchor="start" fill="#111">on frames 3'-0" above terrace</text>
+<text x="222.00" y="53.60" font-size="2.78" text-anchor="start" fill="#111"></text>
+<text x="222.00" y="57.50" font-size="2.78" text-anchor="start" fill="#111">Solar heater: 2 x 250 L/day</text>
+<text x="222.00" y="61.40" font-size="2.78" text-anchor="start" fill="#111">tilt 25 deg, facing south</text>
+<text x="222.00" y="65.30" font-size="2.78" text-anchor="start" fill="#111"></text>
+<text x="222.00" y="69.20" font-size="2.78" text-anchor="start" fill="#111">Overhead tanks: 2 x 1500 L plastic</text>
+<text x="222.00" y="73.10" font-size="2.78" text-anchor="start" fill="#111">on the stair headroom roof</text>
+<text x="222.00" y="77.00" font-size="2.78" text-anchor="start" fill="#111"></text>
+<text x="222.00" y="80.90" font-size="2.78" text-anchor="start" fill="#111">Edge protection 3'-6" high:</text>
+<text x="222.00" y="84.80" font-size="2.78" text-anchor="start" fill="#111">1'-0" solid + 2'-6" railing,</text>
+<text x="222.00" y="88.70" font-size="2.78" text-anchor="start" fill="#111">so it does not shade the panels.</text>
+<text x="222.00" y="92.60" font-size="2.78" text-anchor="start" fill="#111"></text>
+<text x="222.00" y="96.50" font-size="2.78" text-anchor="start" fill="#111">Panel positions assume the road is on</text>
+<text x="222.00" y="100.40" font-size="2.78" text-anchor="start" fill="#111">the east. If that changes, the panels</text>
+<text x="222.00" y="104.30" font-size="2.78" text-anchor="start" fill="#111">must be turned to face south again.</text>
+<text x="222.00" y="108.20" font-size="2.78" text-anchor="start" fill="#111"></text>
+<text x="222.00" y="112.10" font-size="2.78" text-anchor="start" fill="#111">Shading tested 9:00-15:00 on 21 Dec,</text>
+<text x="222.00" y="116.00" font-size="2.78" text-anchor="start" fill="#111">21 Mar and 21 Jun (see report).</text></svg>
